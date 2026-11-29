@@ -11,6 +11,11 @@
 *By **Soumitra Patra** · Security Analyst | VAPT*
 
 </div>
+<div align="center">
+  <img src="assets/ctf-portfolio-banner.png"
+       width="100%"
+       alt="CTF Writeups - Cybersecurity Portfolio">
+</div>
 
 ---
 
